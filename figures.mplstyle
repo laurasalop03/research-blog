@@ -1,0 +1,55 @@
+# Shared figure style for every study notebook.
+# Use it at the top of a notebook (notebooks run from research/NN-topic/):
+#     plt.style.use("../../figures.mplstyle")
+#
+# Figures are exported once with a transparent background and must read on both
+# the site's light page (#ffffff) and dark page (#222222). Every colour here has
+# at least 3:1 contrast on both; #808080 text is about 4:1 on each, the best a
+# single grey can do on both backgrounds.
+
+## Background: transparent, in the notebook and in saved PNGs
+figure.facecolor: none
+axes.facecolor: none
+savefig.facecolor: none
+savefig.transparent: True
+savefig.dpi: 200
+savefig.bbox: tight
+savefig.pad_inches: 0.05
+
+## Size: matches the site's full-width figures
+figure.figsize: 10, 4.5
+figure.dpi: 100
+figure.constrained_layout.use: True
+
+## Fonts: the site uses Source Sans 3; falls back to DejaVu Sans if it isn't installed
+font.family: sans-serif
+font.sans-serif: Source Sans 3, DejaVu Sans
+font.size: 11
+axes.titlesize: 13
+axes.titleweight: semibold
+axes.titlelocation: left
+axes.labelsize: 11
+legend.fontsize: 10
+
+## Text, axes and ticks in mid-grey
+text.color: 808080
+axes.labelcolor: 808080
+axes.edgecolor: 808080
+axes.titlecolor: 808080
+xtick.color: 808080
+ytick.color: 808080
+legend.labelcolor: 808080
+
+## Minimal frame and a light grid
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+grid.color: 808080
+grid.alpha: 0.25
+grid.linewidth: 0.6
+legend.frameon: False
+
+## Lines and colours: blue, orange, green, red, purple, grey
+lines.linewidth: 1.4
+axes.prop_cycle: cycler('color', ['3d7cc9', 'b8711f', '3a9a6a', 'd1495b', '8e6cc0', '8c8c8c'])
+image.cmap: viridis
